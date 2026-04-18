@@ -9,3 +9,6 @@ node_modules/
 *.log
 dist/
 build/
+
+plan.md
+agents.md
